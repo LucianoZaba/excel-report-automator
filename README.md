@@ -158,7 +158,7 @@ pip install -r requirements.txt
 Colocar el archivo de entrada en:
 
 ```text
-data/raw/ejemplo.xlsx
+data/raw/ventas.xlsx
 ```
 
 Ejecutar:
@@ -172,17 +172,15 @@ El resultado se guardará en:
 ```text
 data/processed/reporte_limpio.xlsx
 ```
-### 📄 Archivo de prueba
+### 📄 Datos de entrada
 
-El proyecto incluye `data/raw/ejemplo.xlsx` como archivo de prueba para poder ejecutar el programa inmediatamente después de la instalación.
-
-Podés utilizarlo para comprobar el funcionamiento del automatizador:
+El repositorio no incluye archivos de datos: `data/raw/` y `data/processed/` quedan fuera de git. Poné tu propio Excel o CSV en `data/raw/` y corré:
 
 ```bash
 python app.py
 ```
 
-El archivo es únicamente un ejemplo y **podés eliminarlo o reemplazarlo por tu propio archivo Excel** cuando quieras utilizar el proyecto con datos reales.
+Cualquier archivo que copies ahí se procesa en local y no se sube al repositorio.
 
 
 ### Especificar archivo de entrada y salida
